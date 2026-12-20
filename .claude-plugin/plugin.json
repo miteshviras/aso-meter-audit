@@ -1,0 +1,9 @@
+{
+  "name": "aso-meter-audit",
+  "version": "1.0.0",
+  "description": "App Store Optimization audit for iOS and Google Play listings, by ASO Meter.",
+  "author": { "name": "ASO Meter", "url": "https://asometer.com" },
+  "homepage": "https://asometer.com",
+  "license": "MIT",
+  "keywords": ["aso", "app-store", "google-play"]
+}
