@@ -13,6 +13,13 @@
     "agent-skill"
   ],
   "homepage": "https://asometer.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miteshviras/aso-meter-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/miteshviras/aso-meter-audit/issues"
+  },
   "license": "MIT",
   "author": "ASO Meter",
   "type": "module",
