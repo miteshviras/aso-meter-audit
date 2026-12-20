@@ -1,8 +1,17 @@
 {
   "name": "aso-meter-audit",
   "version": "1.0.0",
-  "description": "App Store Optimization audit skill for Claude Code and other AI agents: scores iOS and Google Play listings on a 155-point rubric and writes a report with fixes.",
-  "keywords": ["aso", "app-store-optimization", "app-store", "google-play", "claude", "claude-code", "skill", "agent-skill"],
+  "description": "App Store Optimization audit skill for Claude Code and other AI agents: scores iOS and Google Play listings on a 155-point rubric, checks store policy, and writes a report with fixes.",
+  "keywords": [
+    "aso",
+    "app-store-optimization",
+    "app-store",
+    "google-play",
+    "claude",
+    "claude-code",
+    "skill",
+    "agent-skill"
+  ],
   "homepage": "https://asometer.com",
   "license": "MIT",
   "author": "ASO Meter",
@@ -10,11 +19,18 @@
   "bin": {
     "aso-meter-audit": "bin/aso-meter-audit.mjs"
   },
-  "files": ["bin", "skills", ".claude-plugin", "README.md", "LICENSE"],
+  "files": [
+    "bin",
+    "skills",
+    ".claude-plugin",
+    "README.md",
+    "LICENSE"
+  ],
   "engines": {
     "node": ">=18"
   },
   "scripts": {
+    "build:skill": "node scripts/build-skill.mjs",
     "test": "node --test"
   }
 }
