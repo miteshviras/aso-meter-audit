@@ -14,6 +14,8 @@ Audit this listing: https://apps.apple.com/us/app/your-app/id123456789
 
 Made by [ASO Meter](https://asometer.com). Free and MIT licensed. It works on its own, and gets better data when you connect the optional [ASO Meter MCP server](#connect-aso-meter-optional).
 
+<a href="https://www.buymeacoffee.com/miteshviras329"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=miteshviras329&amp;button_colour=FFDD00&amp;font_colour=000000&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=ffffff" alt="Buy me a coffee" height="50"></a>
+
 ---
 
 ## Contents
