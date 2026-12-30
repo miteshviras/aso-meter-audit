@@ -538,6 +538,7 @@ All scores come from one data array with one scoring function, and the live scor
 - copy the new text into your Fastlane files, after you approve each field
 - update your ASO Meter website text
 - re-audit once the changes are live
+- save the audit to your ASO Meter account, where you can open and share it (with the ASO Meter MCP connected; 1 MCP call, no credits)
 
 ## What it can't check
 

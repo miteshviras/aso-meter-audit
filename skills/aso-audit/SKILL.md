@@ -64,7 +64,7 @@ What `get_audit` returns, and what it covers:
 | `keywords[]`: `term`, `rank` (position in that store's search, null if not in the results checked), `in_title`, `in_short_description`, `in_description` | Pillar 3.3 to 3.5 and section 8.1, with real ranks |
 | `aso_meter.score`, `categories`, `top_issues` | ASO Meter's own 0 to 100 score. Show it next to yours (section 7.3) |
 | `screenshot_review` | ASO Meter's AI review of the screenshots, if it has finished. Use it as evidence for Pillar 5, tagged `[ASO Meter]` |
-| `report_url` | Link to the full report in the ASO Meter web app |
+| `report_url` | Link to the full report in the ASO Meter app |
 
 The audit does not contain: the iOS keyword field (it's private), developer replies to reviews, conversion or download numbers, app size, Android vitals and Apple Ads popularity. Get those from the user or mark them unverified.
 
@@ -481,8 +481,9 @@ Reply in chat in at most 30 lines: the grade(s) with label and coverage, the ASO
 
 - run a competitor comparison
 - copy the recommended text into the project's Fastlane files (Project or Compare mode, after the user approves each field)
-- update the app's ASO Meter website text to match (only if the ASO Meter MCP is connected: call `get_instructions` with command `sync`)
+- update the app's ASO Meter website text to match (only if the ASO Meter MCP is connected: call `get_instructions` with command `site-sync`)
 - re-audit after the changes go live, to compare scores
+- save this audit to their ASO Meter account, where they can open and share it (follow `get_instructions` with command `audit-sync`, which calls `sync_audit` with the store link, app name, grade, coverage, pillar scores, top issues and the report.md text; it costs 1 MCP call and no credits). Offer this only if the ASO Meter tools are connected and the app has a store link.
 
 ---
 
